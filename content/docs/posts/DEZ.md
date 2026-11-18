@@ -49,6 +49,16 @@ continuously avoided disclosing material information.
 _Summary of Ningi Research's public report announcement of 18 November 2026. Figures are
 the analyst's; the full report, including FFG filings in appendix, sits behind their site._
 
+## Update on 2026-11-18
+
+Black Styx Capital's campaign notification (received 10:12 UTC) confirms the same report
+and adds a few data points: report published **18 Nov 2026, 09:15**, market cap
+**EUR 1.541bn**, and an explicit attribution of the consolidation argument to **IFRS 11**,
+which Ningi says prevents full consolidation of FFG Industries. It also flags related-party
+risk around the Ukraine MoD orders and repeats the 71.6m-share dilution.
+
+Same thesis, second source — no contradiction of the note above.
+
 ## Closing prices
 
 | Date | Close | Adj close |
