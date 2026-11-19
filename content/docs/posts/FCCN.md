@@ -1,0 +1,29 @@
+---
+title: 'Spectral Capital Corporation ($FCCN)'
+date: '2026-11-19T16:09:03+00:00'
+tags: [analyst/white-diamond-research, focus/security, market/united-states, potential/short, sector/technology, thesis/fraud, thesis/dilution]
+type: stock
+ticker: FCCN
+draft: true
+updated: 2026-11-19
+---
+# Spectral Capital Corporation ($FCCN)
+
+White Diamond Research is short Spectral Capital (OTCQB: FCCN), a micro-cap trading around $1.42 after a year of steady erosion. The note was published 19 November 2026, 15:35, with a market cap of $150.215m.
+
+The core allegation is that the revenue is not real — or at least is not the company's. WDR argues that 2026 revenues stem largely from the 31 December 2025 Telvantis acquisition, and that those revenues arrive with thin gross profit and continuing operating losses. More damagingly, the key customers appear to overlap with Spectral's own major vendors, which implies circular revenue: the company selling to parties it also buys from, with the cash coming back around.
+
+The balance sheet carries two live threats. A 29 December 2026 clause requires a $65m VWAP value for 10m TVS shares, failing which Spectral must issue more shares or rescind the deal — near-term dilution risk inside six weeks of the report. Separately, a 2m-share stock-promotion grant has already lapsed its resale restriction, meaning those shares can be sold into the market.
+
+[More at White Diamond Research](https://whitediamondresearch.com/research/spectral-capital-revenue-appears-to-be-circular-and-massive-dilution-next-month/)
+
+*Summary source: Black Styx Capital campaign notification. The summary in the notification was produced by AI from White Diamond Research's report; Black Styx disclaims liability for it, and the details above should be read against WDR's original.*
+
+## Closing prices
+
+| Date | Close | Adj close |
+| --- | --- | --- |
+| 2025-12-31 | USD 4.13 | USD 4.13 |
+| 2026-11-19 | USD 1.42 | USD 1.42 |
+
+_Source: Yahoo Finance end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
