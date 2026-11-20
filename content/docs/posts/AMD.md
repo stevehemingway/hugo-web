@@ -1,11 +1,11 @@
 ---
 title: 'Advanced Micro Devices, Inc. ($AMD)'
 date: '2026-11-19T16:36:12+00:00'
-tags: [analyst/bear-cave, focus/security, market/nasdaq, potential/short, sector/semiconductors, thesis/debt, thesis/growth]
+tags: [analyst/bear-cave, analyst/hunterbrook-media, focus/security, market/nasdaq, potential/short, sector/semiconductors, thesis/debt, thesis/growth, thesis/geopolitics]
 type: stock
 ticker: AMD
 draft: true
-updated: 2026-11-19
+updated: 2026-11-20
 ---
 # Advanced Micro Devices, Inc. ($AMD)
 
@@ -27,3 +27,29 @@ The scale of the contingent obligations is the point. Bear Cave tallies roughly 
 | 2026-11-19 | USD 490.26 | USD 490.26 |
 
 _Source: Yahoo Finance end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Update on 2026-11-20
+
+Hunterbrook Media, which is short AMD, reports that the House Foreign Affairs Committee
+released confidential Commerce Department licence records for AMD and Nvidia chip exports
+to China. AMD applied for eight licences of 75,000 MI325X chips each; four were approved,
+covering 300,000 chips — about 34% of the 879,868 chips approved in total as of 11 May 2026.
+The named consignees on AMD's approved applications were a ByteDance subsidiary, a Tencent
+subsidiary, Kuaishou and Beijing DiDi. Every AMD application stated a "low" risk of diversion.
+
+The committee highlighted that the Department of War has designated Tencent a Chinese
+military company. It also names eight companies on Nvidia's applications as possible
+installers — including Maginfra and Aivres Systems — and notes that some of them appear as
+ultimate consignees on AMD applications too, without saying which.
+
+This links to Hunterbrook's earlier report that Maginfra, Aivres and Singapore-based Kaytus
+distribute AMD firmware 99.94% identical to that of IEIT Systems, a Chinese server maker
+blacklisted in March 2025 and which listed Aivres and Kaytus as wholly owned subsidiaries
+in its 2023 interim report. The committee did not accuse AMD of wrongdoing, and exports
+under an approved licence are generally legal. AMD said it "complied with applicable U.S.
+laws and regulations".
+
+[More at Hunterbrook](https://newsletter.hntrbrk.com/p/breaking-congress-releases-confidential)
+
+*Summary source: Hunterbrook Media newsletter received 2026-11-20 13:03 UTC. Hunterbrook
+Capital is short $AMD; the note above covers a separate Bear Cave short thesis.*
