@@ -27,3 +27,11 @@ The balance sheet carries two live threats. A 29 December 2026 clause requires a
 | 2026-11-19 | USD 1.42 | USD 1.42 |
 
 _Source: Yahoo Finance end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Update on 2026-11-22
+
+The Bear Cave #353 recaps White Diamond's report and notes Spectral's rebuttal: a company filing says **major customers can also be major suppliers**, describing this as normal for the industry. White Diamond's circular-revenue allegation therefore stands contested on characterisation rather than on facts.
+
+Market cap is given as **USD 177m** on 22 November, above the USD 150.215m stated at publication — the shares have firmed since, not fallen.
+
+*Source: The Bear Cave #353, <https://thebearcave.substack.com/p/the-bear-cave-353>. Reached via the shortseller mailbox on 22 November 2026.*

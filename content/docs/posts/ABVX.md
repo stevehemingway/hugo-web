@@ -25,3 +25,19 @@ The "for the ages" framing is Scorpion's, and the company has not yet been heard
 | 2026-11-20 | USD 69.99 | USD 69.99 |
 
 _Source: Yahoo Finance end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Update on 2026-11-22
+
+Abivax has responded. The Bear Cave #353 (Hunterbrook Media, 22 November 2026) reports that the company issued a statement saying "the report contains numerous factually inaccurate and misleading statements, assumptions, and conclusions" — the first substantive pushback on Scorpion's claims.
+
+The newsletter restates the core allegations, which add detail to the thin original notification:
+
+- Scorpion says its commissioned laboratory studies raise concerns that obefazimod accumulates in tissue and could promote cancer.
+- It questions how trial participants were monitored for safety.
+- It argues the drug's apparent benefit was exaggerated by unusually low placebo remission rates.
+
+Also worth noting from the same edition: Scorpion's report describes Abivax as a EUR 5.57bn company on Euronext Paris, which is the primary listing — the NASDAQ line is secondary. That is a correction to how the original note framed the listing.
+
+No view is taken here on which side is right. This is a scientific dispute, and neither party has published raw data in a form that settles it.
+
+*Source: The Bear Cave #353, <https://thebearcave.substack.com/p/the-bear-cave-353>. Reached via the shortseller mailbox on 22 November 2026.*

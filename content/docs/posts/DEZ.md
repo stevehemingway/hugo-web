@@ -67,3 +67,11 @@ Same thesis, second source — no contradiction of the note above.
 | 2026-11-18 | EUR 8.38 | EUR 8.38 |
 
 _Source: Yahoo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Update on 2026-11-22
+
+Deutz has publicly rejected the report, calling its key conclusions **"unfounded"** and maintaining that independent auditors' assessments support its expected consolidation of FFG Industries. The Bear Cave also adds detail that was missing from both earlier summaries: **a former Ukrainian politician owns 45% of a key FFG business and holds veto rights that prevent Deutz from fully controlling it**, and NINGI estimates that different accounting would remove **EUR 546m** from expected 2027 revenue.
+
+Market cap is given as **EUR 1.78bn** on 22 November, above the EUR 1.541bn at publication.
+
+*Source: The Bear Cave #353, <https://thebearcave.substack.com/p/the-bear-cave-353>. Reached via the shortseller mailbox on 22 November 2026.*

@@ -69,3 +69,11 @@ the Michigan carrier-test attach rate as about **120% above the theoretical ceil
 material divergence from the note above.
 
 The stock fell from USD 97.50 to USD 86.71 on the day — roughly **11%**.
+
+## Update on 2026-11-22
+
+The Bear Cave #353 restates Fuzzy Panda's case and adds two specifics not in the original notification: the state investigators who referred suspected Medicaid fraud did so after finding that **documentation did not support any of the claims reviewed**, and the report **estimates that eliminating excessive carrier screening could erase more than 80% of EBITDA**.
+
+Market cap is given as **USD 4.30bn** on 22 November, down from USD 4.658bn at publication.
+
+*Source: The Bear Cave #353, <https://thebearcave.substack.com/p/the-bear-cave-353>. Reached via the shortseller mailbox on 22 November 2026.*

@@ -42,3 +42,11 @@ sits with Gotham._
 _Source: Yahoo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
 
 The stock is down about **10%** on the day and roughly **35%** year to date.
+
+## Update on 2026-11-22
+
+The Bear Cave #353 (Hunterbrook Media) recaps Gotham's report and adds one concrete number that was not in the original notification: Gotham reviewed **3,913 test flights** and found that the advertised **336-nautical-mile** flight occurred **only once** among them. It also restates the challenge to orders from financially strained customers.
+
+The newsletter puts BETA's market cap at **USD 4.02bn** as of 22 November, down from USD 4.65bn when the note was written — consistent with the post-report slide.
+
+*Source: The Bear Cave #353, <https://thebearcave.substack.com/p/the-bear-cave-353>. Reached via the shortseller mailbox on 22 November 2026.*
