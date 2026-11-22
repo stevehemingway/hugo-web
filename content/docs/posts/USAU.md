@@ -39,3 +39,11 @@ _Summary as supplied in the Black Styx campaign notification; the underlying rep
 _Source: Yahoo Finance end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
 
 The stock is down 49% year-to-date and fell a further 7.1% on the day the campaign was published.
+
+## Update on 2026-11-22
+
+Black Styx's weekly review (calendar week 47) keeps the campaign in profit: the stock stands at **USD 7.73**, so the short is up **+27.3% since the assumed entry at USD 10.63** (13 November), or +17.3% market-adjusted against a 10% fall in the Nasdaq Composite over the same stretch.
+
+The only new factual item is the scale of the dilution being priced: Black Styx puts it at **possibly 13 million or more new shares against 16.5 million currently outstanding** — a near-doubling of the share count if it lands.
+
+*Source: Black Styx Capital, Weekly Styx Update, calendar week 47 (2026-11-22).*
