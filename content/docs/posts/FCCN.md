@@ -5,7 +5,7 @@ tags: [analyst/white-diamond-research, focus/security, market/united-states, pot
 type: stock
 ticker: FCCN
 draft: true
-updated: 2026-11-19
+updated: 2026-11-24
 ---
 # Spectral Capital Corporation ($FCCN)
 
@@ -35,3 +35,24 @@ The Bear Cave #353 recaps White Diamond's report and notes Spectral's rebuttal: 
 Market cap is given as **USD 177m** on 22 November, above the USD 150.215m stated at publication — the shares have firmed since, not fallen.
 
 *Source: The Bear Cave #353, <https://thebearcave.substack.com/p/the-bear-cave-353>. Reached via the shortseller mailbox on 22 November 2026.*
+
+## Update on 2026-11-24
+
+Black Styx closed the White Diamond Research short at **US$2.09 on 24 November 2026 (18:00), for a total return of −32.3%**. The exit came from the proprietary risk monitor rather than from anything in the thesis, with the usual formula: the risk-reward profile "shifted beyond our calibrated thresholds".
+
+This was a loss from the start. The shares were already at US$1.60 on publication day, drifted to US$1.84 by 20 November and US$1.85 by 23 November, then closed at US$2.09 — the day's high of the whole window.
+
+| Date | Close |
+| --- | --- |
+| 2026-11-12 | USD 1.83 |
+| 2026-11-18 | USD 1.72 |
+| 2026-11-19 (publication) | USD 1.60 |
+| 2026-11-20 | USD 1.84 |
+| 2026-11-23 | USD 1.85 |
+| 2026-11-24 (exit) | USD 2.09 |
+
+Worth recording plainly: the market rejected this thesis. The circular-revenue allegation, the 29 December VWAP clause and the lapsed promotion-share restriction were all live catalysts, and the stock went the other way. The company's rebuttal — that major customers can also be major suppliers — was already noted on 22 November, and the shares firmed after it rather than fading.
+
+The 29 December 2026 clause is still ahead. Whatever happens there, this campaign will not be the vehicle that captures it.
+
+*Source: Black Styx Capital exit notification, 24 November 2026 (18:07 UTC); Yahoo Finance end-of-day prices.*
