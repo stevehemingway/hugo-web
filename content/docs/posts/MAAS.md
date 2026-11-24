@@ -7,7 +7,7 @@ tickers: [MAAS]
 analyst: j-capital-research
 source: 2026-11-15
 draft: true
-updated: 2026-11-17
+updated: 2026-11-24
 ---
 
 # Maase Inc. (MAAS)
@@ -23,3 +23,22 @@ The weekly update carries only the table row — company, analyst and return —
 Ticker confirmed by Steve as `NASDAQ: MAAS`; corroborated against Yahoo Finance, which resolves `MAAS` to Maase Inc. at USD 9.88.
 
 _Source: Weekly Styx Update, 15 November 2026 (Week 46, reporting period 9–15 November 2026)._
+
+## Update on 2026-11-24
+
+Black Styx closed the J Capital Research short on Maase at **US$10.40 on 24 November 2026 (15:45), for a total return of +12.8%**. The campaign was published on 15 October 2026 at a stated market cap of **US$5.758bn**.
+
+The trade worked: the shares drifted steadily lower from the low US$12s at the start of October to below US$10 by mid-November, then bounced modestly into the exit.
+
+| Date | Close |
+| --- | --- |
+| 2026-10-28 | USD 12.19 |
+| 2026-11-04 | USD 11.15 |
+| 2026-11-13 | USD 9.98 |
+| 2026-11-20 | USD 9.18 |
+| 2026-11-23 | USD 9.66 |
+| 2026-11-24 | USD 10.14 |
+
+This note still carries no J Capital thesis — the campaign arrived only as a row in the weekly update table, and the underlying report is paid content. The exit is the first substantive information attached to it, and it tells us the short was ahead from entry and closed while still profitable.
+
+*Source: Black Styx Capital exit notification, 24 November 2026 (16:05 UTC); Yahoo Finance end-of-day prices.*
