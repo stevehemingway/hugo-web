@@ -5,7 +5,7 @@ tags: [analyst/white-diamond-research, focus/security, market/united-states, pot
 type: stock
 ticker: FCCN
 draft: true
-updated: 2026-11-24
+updated: 2026-11-29
 ---
 # Spectral Capital Corporation ($FCCN)
 
@@ -56,3 +56,7 @@ Worth recording plainly: the market rejected this thesis. The circular-revenue a
 The 29 December 2026 clause is still ahead. Whatever happens there, this campaign will not be the vehicle that captures it.
 
 *Source: Black Styx Capital exit notification, 24 November 2026 (18:07 UTC); Yahoo Finance end-of-day prices.*
+
+## Update on 2026-11-29
+
+**Campaign exited — system stop, Tuesday 24 November 2026.** BlackStyx's risk system cut White Diamond's Spectral short after six days: campaign return **−32.3%**, investor return **−47.2%** from the US$1.58 assumed entry on 18 November. It was −16.5% at the prior week's check and the stop saved worse: shares reached US$2.32 by Friday, which would have been −46.8%.

@@ -7,7 +7,7 @@ tickers: [MAAS]
 analyst: j-capital-research
 source: 2026-11-15
 draft: true
-updated: 2026-11-24
+updated: 2026-11-29
 ---
 
 # Maase Inc. (MAAS)
@@ -42,3 +42,7 @@ The trade worked: the shares drifted steadily lower from the low US$12s at the s
 This note still carries no J Capital thesis — the campaign arrived only as a row in the weekly update table, and the underlying report is paid content. The exit is the first substantive information attached to it, and it tells us the short was ahead from entry and closed while still profitable.
 
 *Source: Black Styx Capital exit notification, 24 November 2026 (16:05 UTC); Yahoo Finance end-of-day prices.*
+
+## Update on 2026-11-29
+
+**Campaign exited — system exit, Tuesday 24 November 2026.** J Capital's Maase short closed at **+12.8%** campaign (**+13.9%** investor) after just under six weeks from the US$11.92 entry of 14 October. The profit peaked at 23.0% the previous week; shares finished Friday at US$11.13, a level that would have cut the return to 6.6%. Exit reason: technical, book-the-profit.

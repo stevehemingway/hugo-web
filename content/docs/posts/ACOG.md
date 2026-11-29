@@ -7,7 +7,7 @@ tickers: [ACOG]
 analyst: shortfinder
 source: 2026-11-09
 draft: false
-updated: 2026-11-17
+updated: 2026-11-29
 ---
 
 # Alpha Cognition Inc. ($ACOG)
@@ -49,3 +49,7 @@ The short was briefly ahead in mid-November, reaching US$7.92 on 17 November, th
 Black Styx does not publish its exit reasoning beyond "the current risk-reward profile has shifted beyond our calibrated thresholds", so there is no stated trigger. Alpha Cognition was the weakest of the sixteen active campaigns in the previous weekly review, and this exit closes out that underperformer.
 
 *Source: Black Styx Capital exit notification, 23 November 2026 (15:36 UTC); Yahoo Finance end-of-day prices.*
+
+## Update on 2026-11-29
+
+**Campaign exited — system stop, Monday 23 November 2026.** Shortfinder's Alpha Cognition short was stopped out at US$9.35 for **−12.8%** campaign (**−6.4%** investor) after a little over two weeks from the US$8.29 entry of 6 November. The trade opened at −0.1% at the first weekly check and −8.6% at the second; shares rose to US$9.68 by Friday, which would have been −16.8%.

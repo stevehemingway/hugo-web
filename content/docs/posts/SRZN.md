@@ -7,7 +7,7 @@ tickers: [SRZN]
 analyst: shortfinder
 source: 2026-11-24
 draft: true
-updated: 2026-11-24
+updated: 2026-11-29
 ---
 
 # Surrozen, Inc. (SRZN)
@@ -43,3 +43,7 @@ Shortfinder sees further downside and sets a target of **US$24.75** on a short-t
 The stock tripled off its mid-September level on 24 September and has held most of that gain, trading around US$31 into the campaign publication. It is well above the US$11.60 at which the resale holders bought, so those sellers are deep in profit and the S-3 register creates obvious supply above the market.
 
 _Summary as supplied in the Black Styx campaign notification; the underlying report is paid content and was not reviewed. Prices from Yahoo Finance, SRZN._
+
+## Update on 2026-11-29
+
+Weekly Styx Update (Week 48, reporting 23–29 Nov): campaign still active, short stands at −2.5% since the assumed entry at US$31.03; shares edged up another 0.4% to US$31.80 after a 2.1% pre-publication rise. The whole book went yellow as the Nasdaq rallied 6.68%. Shortfinder's stated target remains US$24.75 through S-3 effectiveness.
