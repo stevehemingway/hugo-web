@@ -30,3 +30,7 @@ This presents a massive asymmetric opportunity for investors.  As to Insulet, we
 | 2026-11-04 | USD 165.02 | USD 165.02 |
 
 _Source: Tiingo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Update on 2026-11-29
+
+Executive VP and CFO replaced on 7 December after ~1 year 2 months — predecessor lasted ~1 year 5 months, making the incoming finance chief Insulet's third in under three years. Company said the change was not over accounting, controls, financial statements or operations. (The Bear Cave #354)
