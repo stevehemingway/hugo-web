@@ -5,7 +5,7 @@ tags: [analyst/capybara-research, focus/security, market/united-states, potentia
 type: stock
 ticker: EMAT
 draft: true
-updated: 2026-11-22
+updated: 2026-11-30
 ---
 # Evolution Metals & Technologies Corp. ($EMAT)
 
@@ -36,3 +36,14 @@ The company has not been heard in the summary available here, and none of the ab
 _Source: Yahoo Finance end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends. No 2025 year-end price exists — the company listed on 7 January 2026._
 
 The shares are down **97% since listing** and **52%** since the assumed entry on 13 November.
+
+
+## Update on 2026-11-30
+
+**Campaign exited.** Black Styx's risk monitor generated an exit signal for the EMAT short, executed at **30 November 2026, 14:30** at **USD 0.79**. The campaign closed for a **total return of +15.1%** since the assumed entry of 13 November, held six days short of two weeks.
+
+The exit is described purely as a risk-monitor decision — the risk-reward profile moved beyond Black Styx's calibrated thresholds — not as a view that the Capybara thesis has played out or been disproved. No new allegation or company response is contained in the exit notification.
+
+The short never made it to the 52% paper gain mentioned in the previous update: the shares bottomed around **USD 0.603** on 20 November and had recovered to **USD 0.79** by the exit. Even so, +15.1% in a little over two weeks is a good outcome for a stock that had already lost 97% since listing. With the price this low, the remaining downside was small relative to the risk of a squeeze — the risk monitor may have reached the same conclusion.
+
+*Source: Black Styx Capital campaign exit notification, 30 November 2026.*
