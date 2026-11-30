@@ -5,7 +5,7 @@ tags: [analyst/spruce-point, focus/security, market/canada, potential/short, sec
 type: stock
 ticker: GRGD
 draft: true
-updated: 2026-11-22
+updated: 2026-11-30
 ---
 # Groupe Dynamite Inc. ($GRGD)
 
@@ -35,3 +35,13 @@ Listed on the TSX (symbol GRGD.TO); the prices below are in Canadian dollars.
 _Source: Yahoo Finance end-of-day, symbol GRGD.TO. Prices are unadjusted; the adjusted column incorporates splits and dividends._
 
 The shares are down **43% year to date** and fell **12%** on the day the report was published (17 November: 56.64 to 49.83).
+
+## Update on 2026-11-30
+
+**Campaign exited — at a loss.** Black Styx's risk monitor issued an exit signal and the GRGD short was closed at **30 November 2026, 15:15** at **CAD 59.09**, for a **total return of −4.3%** since the 16 November assumed entry.
+
+This one ran against the short. From the **CAD 47.15** mark on 20 November the shares rallied **25%** to the exit price, and the position went from **+16.8%** in the money to a modest loss in ten days. The exit is again framed purely as a risk-monitor decision — risk-reward beyond calibrated thresholds — not as a change in the Spruce Point view.
+
+Nothing in the notification addresses the thesis itself: inventory growth, TikTok and web traffic deceleration, and the 35–70% downside call all stand or fall with the next set of results. The lesson is that a good thesis can still lose money on timing, and the risk monitor did its job by cutting it small.
+
+*Source: Black Styx Capital campaign exit notification, 30 November 2026.*
