@@ -7,7 +7,7 @@ tickers: [CYPH]
 analyst: fugazi-research
 source: 2026-11-15
 draft: false
-updated: 2026-11-17
+updated: 2026-12-01
 ---
 
 # Cypherpunk Technologies (CYPH)
@@ -23,3 +23,13 @@ The same campaign appeared in the *Weekly Styx Update, 15 November 2026*, where 
 Note: this file did not exist when the roundups were processed, so it was created from the roundup mentions rather than appended to an existing note.
 
 _Source: The Bear Cave #352, 15 November 2026; Weekly Styx Update, 15 November 2026._
+
+## Update on 2026-12-01
+
+Black Styx exit notification (1 Dec 2026, 14:30) for the Fugazi Research campaign, published 9 Nov 2026.
+
+- **Exit price:** 1.91 USD
+- **Total return:** +34.3%
+- **Reason:** BlackStyx proprietary risk monitor exit signal — risk-reward profile shifted beyond calibrated thresholds. No thesis change.
+
+_Source: Black Styx Capital campaign notification, 1 December 2026._
