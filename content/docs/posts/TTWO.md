@@ -4,7 +4,7 @@ date: '2026-11-20T14:02:56+00:00'
 tags: [analyst/citrini-research, focus/security, market/nasdaq, potential/short, sector/technology, thesis/valuation]
 type: stock
 ticker: TTWO
-draft: true
+draft: false
 updated: 2026-11-20
 ---
 # Take-Two Interactive Software, Inc. ($TTWO)

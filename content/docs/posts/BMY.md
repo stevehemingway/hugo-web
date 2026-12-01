@@ -4,7 +4,7 @@ date: '2026-11-29T16:00:00+00:00'
 tags: [focus/security, potential/short, sector/healthcare, thesis/governance, market/united-states]
 type: stock
 ticker: BMY
-draft: true
+draft: false
 ---
 # Bristol Myers Squibb ($BMY)
 

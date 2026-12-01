@@ -4,7 +4,7 @@ date: '2026-11-16T00:00:00+00:00'
 tags: [analyst/capybara-research, focus/security, market/united-states, potential/short, sector/mining, thesis/fraud, thesis/governance]
 type: stock
 ticker: EMAT
-draft: true
+draft: false
 updated: 2026-11-30
 ---
 # Evolution Metals & Technologies Corp. ($EMAT)

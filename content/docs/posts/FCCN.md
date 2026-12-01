@@ -4,7 +4,7 @@ date: '2026-11-19T16:09:03+00:00'
 tags: [analyst/white-diamond-research, focus/security, market/united-states, potential/short, sector/technology, thesis/fraud, thesis/dilution]
 type: stock
 ticker: FCCN
-draft: true
+draft: false
 updated: 2026-11-29
 ---
 # Spectral Capital Corporation ($FCCN)

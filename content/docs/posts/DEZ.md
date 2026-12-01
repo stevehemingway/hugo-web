@@ -4,7 +4,7 @@ date: '2026-11-18T09:21:21+00:00'
 tags: [analyst/ningi-research, focus/security, market/germany, potential/short, sector/industrial-machinery, thesis/management]
 type: stock
 ticker: DEZ
-draft: true
+draft: false
 updated: 2026-11-18
 ---
 # Deutz AG ($DEZ)

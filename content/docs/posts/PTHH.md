@@ -4,7 +4,7 @@ date: '2026-12-01T08:45:00+00:00'
 tags: [analyst/hithawk-research, focus/security, market/germany, potential/short, sector/energy, thesis/fraud, thesis/governance]
 type: stock
 ticker: PTHH
-draft: true
+draft: false
 updated: 2026-12-01
 ---
 # Path2 Hydrogen ($PTHH)

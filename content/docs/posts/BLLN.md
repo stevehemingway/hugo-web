@@ -4,7 +4,7 @@ date: '2026-11-18T13:59:14+00:00'
 tags: [analyst/fuzzy-panda-research, focus/security, market/nasdaq, potential/short, sector/medical-technology, thesis/fraud, thesis/legal]
 type: stock
 ticker: BLLN
-draft: true
+draft: false
 updated: 2026-11-18
 ---
 # BillionToOne, Inc. ($BLLN)

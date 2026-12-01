@@ -4,7 +4,7 @@ date: '2026-11-29T16:00:00+00:00'
 tags: [focus/security, potential/short, sector/biotechnology, thesis/clinical, market/united-states]
 type: stock
 ticker: CAPR
-draft: true
+draft: false
 ---
 # Capricor Therapeutics ($CAPR)
 

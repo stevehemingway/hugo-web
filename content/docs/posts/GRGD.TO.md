@@ -4,7 +4,7 @@ date: '2026-11-17T14:42:12+00:00'
 tags: [analyst/spruce-point-capital, focus/security, market/canada, potential/short, sector/retail, thesis/management, thesis/turnover]
 type: stock
 ticker: GRGD.TO
-draft: true
+draft: false
 ---
 # Groupe Dynamite: Spruce Point short
 

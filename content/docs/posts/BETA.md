@@ -4,7 +4,7 @@ date: '2026-11-18T16:47:16+00:00'
 tags: [analyst/gotham-city-research, focus/security, market/nyse, potential/short, sector/aviation, thesis/growth, thesis/product]
 type: stock
 ticker: BETA
-draft: true
+draft: false
 updated: 2026-11-18
 ---
 # BETA Technologies, Inc. ($BETA)

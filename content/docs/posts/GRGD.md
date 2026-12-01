@@ -4,7 +4,7 @@ date: '2026-11-17T00:00:00+00:00'
 tags: [analyst/spruce-point, focus/security, market/canada, potential/short, sector/retail, thesis/valuation, thesis/growth]
 type: stock
 ticker: GRGD
-draft: true
+draft: false
 updated: 2026-11-30
 ---
 # Groupe Dynamite Inc. ($GRGD)

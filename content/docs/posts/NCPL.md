@@ -4,7 +4,7 @@ date: '2026-11-17T20:01:46+00:00'
 tags: [analyst/fugazi-research, focus/security, market/nasdaq, potential/short, sector/finance, thesis/fraud]
 type: stock
 ticker: NCPL
-draft: true
+draft: false
 updated: 2026-11-17
 ---
 # Netcapital Inc. ($NCPL)

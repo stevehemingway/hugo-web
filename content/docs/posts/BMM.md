@@ -4,7 +4,7 @@ date: '2026-11-29T16:00:00+00:00'
 tags: [analyst/viceroy-research, focus/security, potential/short, sector/mining, thesis/legal, market/canada]
 type: stock
 ticker: BMM
-draft: true
+draft: false
 ---
 # Blue Moon Metals Inc. ($BMM)
 

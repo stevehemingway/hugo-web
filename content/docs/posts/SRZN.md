@@ -6,7 +6,7 @@ type: stock
 tickers: [SRZN]
 analyst: shortfinder
 source: 2026-11-24
-draft: true
+draft: false
 updated: 2026-11-29
 ---
 

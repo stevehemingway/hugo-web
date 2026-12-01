@@ -4,7 +4,7 @@ date: '2026-11-19T16:36:12+00:00'
 tags: [analyst/bear-cave, analyst/hunterbrook-media, focus/security, market/nasdaq, potential/short, sector/semiconductors, thesis/debt, thesis/growth, thesis/geopolitics]
 type: stock
 ticker: AMD
-draft: true
+draft: false
 updated: 2026-11-20
 ---
 # Advanced Micro Devices, Inc. ($AMD)

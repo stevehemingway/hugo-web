@@ -4,7 +4,7 @@ date: '2026-11-20T15:55:17+00:00'
 tags: [analyst/scorpion-capital, focus/security, market/nasdaq, potential/short, sector/biotech, thesis/fraud]
 type: stock
 ticker: ABVX
-draft: true
+draft: false
 updated: 2026-11-20
 ---
 # Abivax SA ($ABVX)

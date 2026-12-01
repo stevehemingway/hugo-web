@@ -6,7 +6,7 @@ type: stock
 tickers: [MAAS]
 analyst: j-capital-research
 source: 2026-11-15
-draft: true
+draft: false
 updated: 2026-11-29
 ---
 

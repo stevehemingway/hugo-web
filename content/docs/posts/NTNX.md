@@ -4,7 +4,7 @@ date: '2026-11-29T16:00:00+00:00'
 tags: [focus/security, potential/short, sector/technology, thesis/governance, market/united-states]
 type: stock
 ticker: NTNX
-draft: true
+draft: false
 ---
 # Nutanix Inc. ($NTNX)
 
