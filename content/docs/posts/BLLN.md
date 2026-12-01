@@ -5,7 +5,7 @@ tags: [analyst/fuzzy-panda-research, focus/security, market/nasdaq, potential/sh
 type: stock
 ticker: BLLN
 draft: false
-updated: 2026-11-18
+updated: 2026-12-01
 ---
 # BillionToOne, Inc. ($BLLN)
 
@@ -77,3 +77,13 @@ The Bear Cave #353 restates Fuzzy Panda's case and adds two specifics not in the
 Market cap is given as **USD 4.30bn** on 22 November, down from USD 4.658bn at publication.
 
 *Source: The Bear Cave #353, <https://thebearcave.substack.com/p/the-bear-cave-353>. Reached via the shortseller mailbox on 22 November 2026.*
+
+## Update on 2026-12-01
+
+Black Styx exit notification (1 Dec 2026, 14:45) for the Fuzzy Panda Research campaign, published 18 Nov 2026.
+
+- **Exit price:** 108.89 USD
+- **Total return:** −11.7% (a loss for the short)
+- **Reason:** BlackStyx proprietary risk monitor exit signal — risk-reward profile shifted beyond calibrated thresholds. No thesis change.
+
+_Source: Black Styx Capital campaign notification, 1 December 2026._
