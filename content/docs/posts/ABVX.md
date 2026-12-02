@@ -5,7 +5,7 @@ tags: [analyst/scorpion-capital, focus/security, market/nasdaq, potential/short,
 type: stock
 ticker: ABVX
 draft: false
-updated: 2026-11-20
+updated: 2026-12-02
 ---
 # Abivax SA ($ABVX)
 
@@ -41,3 +41,13 @@ Also worth noting from the same edition: Scorpion's report describes Abivax as a
 No view is taken here on which side is right. This is a scientific dispute, and neither party has published raw data in a form that settles it.
 
 *Source: The Bear Cave #353, <https://thebearcave.substack.com/p/the-bear-cave-353>. Reached via the shortseller mailbox on 22 November 2026.*
+
+## Update on 2026-12-02
+
+Black Styx has issued an exit signal on the Scorpion Capital short of Abivax. The campaign, published 20 November 2026 at 15:19 with a market cap of $6.310bn, closed at $86.35 on 2 December at 19:15 — a total return of -13.5%, i.e. a loss for the short.
+
+So the short has gone wrong: ABVX now trades above where it stood before the report landed, roughly $80.65 intraday on 20 November having since been recovered and then some. Black Styx frames this as a risk-reward threshold breach rather than a change in view — no new fundamental argument is offered, and the exit notice carries none of the substance of the original thesis or the company's rebuttal.
+
+Worth separating two things: Scorpion's thesis may still be right on the science (this note's 22 November update recorded Abivax's pushback as a denial without supporting data), but being right slowly against a rising price is an expensive way to hold a short. The 11-month investigation and four scientific abstracts have not, in five weeks of trading, translated into a market verdict.
+
+*Source: Black Styx Capital exit notification, received 2 December 2026 19:22. Black Styx disclaims liability for the AI-produced summary in its notifications.*
