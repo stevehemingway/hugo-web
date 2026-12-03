@@ -5,7 +5,7 @@ tags: [analyst/gotham-city-research, focus/security, market/nyse, potential/shor
 type: stock
 ticker: BETA
 draft: false
-updated: 2026-11-18
+updated: 2026-12-03
 ---
 # BETA Technologies, Inc. ($BETA)
 
@@ -50,3 +50,14 @@ The Bear Cave #353 (Hunterbrook Media) recaps Gotham's report and adds one concr
 The newsletter puts BETA's market cap at **USD 4.02bn** as of 22 November, down from USD 4.65bn when the note was written — consistent with the post-report slide.
 
 *Source: The Bear Cave #353, <https://thebearcave.substack.com/p/the-bear-cave-353>. Reached via the shortseller mailbox on 22 November 2026.*
+
+## Update on 2026-12-03
+
+Black Styx's risk monitor generated an **exit signal** for the BETA campaign at **18:30 on 3 December 2026**, at **USD 19.01** — a **total return of +7.7%** for the short (published 18 November at USD 18.47).
+
+This is a risk-management exit, not a thesis reversal: nothing in the Gotham presentation has been withdrawn, and the certification/backlog questions remain open. But the short is close to flat from here and the risk monitor's calibrated thresholds were breached, so the position is being closed rather than held through the next catalyst.
+
+Chart-wise the exit is not far above the entry: BETA closed at USD 18.47 on 18 November and is now USD 19.01, so the entire gain came from the move into the report plus a small drift, with the stock having bounced rather than continued falling.
+
+_Source: Black Styx Capital exit notification, received 3 December 2026 18:37Z._
+
