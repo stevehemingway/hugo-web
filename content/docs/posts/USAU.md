@@ -7,7 +7,7 @@ tickers: [USAU]
 analyst: shortfinder
 source: 2026-11-16
 draft: false
-updated: 2026-11-16
+updated: 2026-12-03
 ---
 
 # U.S. Gold Corp. ($USAU)
@@ -47,3 +47,11 @@ Black Styx's weekly review (calendar week 47) keeps the campaign in profit: the 
 The only new factual item is the scale of the dilution being priced: Black Styx puts it at **possibly 13 million or more new shares against 16.5 million currently outstanding** — a near-doubling of the share count if it lands.
 
 *Source: Black Styx Capital, Weekly Styx Update, calendar week 47 (2026-11-22).*
+
+## Update on 2026-12-03
+
+**Black Styx exited the short on 3 December 2026 at USD 8.73** (exit signal 15:45), for a **total return of +17.9%** on the campaign. The exit was triggered by Black Styx's proprietary risk monitor, which flagged the risk-reward profile as having shifted beyond its calibrated thresholds — a mechanical capital-preservation call rather than any change in the thesis.
+
+The exit lands above the assumed entry of USD 10.63 and above the USD 7.73 mark reported in the week 47 review, so the position gave back part of its best level but still closed solidly in profit. The dilution catalyst that underpinned the thesis — a US$150m shelf against a ~US$176m market cap — still has not resolved.
+
+*Source: Black Styx Capital campaign exit notification, 3 December 2026.*
