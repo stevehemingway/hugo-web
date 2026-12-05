@@ -3,6 +3,7 @@ title: Starbucks
 date: '2026-10-12T21:42:14+01:00'
 tags: [focus/security, potential/short, sector/retail, thesis/macro]
 type: note
+ticker: SBUX
 draft: false
 ---
 # Starbucks

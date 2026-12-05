@@ -1,12 +1,11 @@
 ---
-title: Sesl
+title: VusionGroup SA
 date: '2026-10-12T21:42:14+01:00'
 tags: [potential/short, sector/technology, focus/non-issuer]
 type: note
-ticker: SESL
+ticker: VU.PA
 draft: false
 ---
-This is the content of SESL.m4
 
 Accounting fraud
 Leo E Perry (leoeperry).

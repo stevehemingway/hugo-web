@@ -1,7 +1,7 @@
 ---
-title: Nn6
+title: Paedi Protect AG 
 date: '2026-10-08T16:11:55+01:00'
-tags: []
+ticker: NN6
 type: note
 draft: false
 ---
