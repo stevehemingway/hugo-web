@@ -2,6 +2,7 @@
 title: Slide Insurance
 date: '2026-10-12T21:42:14+01:00'
 tags: [focus/security, focus/theme, potential/short, sector/finance]
+ticker: SLDE
 type: note
 draft: false
 ---
