@@ -21,3 +21,13 @@ The thesis is operating decay plus accounting quality:
 Spruce Point calls for an **Audit Committee review and KPMG rotation**.
 
 _Source: Spruce Point via Black Styx Capital campaign notification, 1 December 2026._
+
+## Update on 2026-12-06 (The Bear Cave #355 digest)
+
+The Bear Cave's free digest (newsletter #355) adds concrete figures to the Spruce Point thesis already summarised above, and one useful clarification.
+
+- **Days sales outstanding of 301 days**, with current receivables at **82% of trailing revenue** versus **18% at peers**.
+- **The agent-vs-principal defence.** Insight's own filing says that where it acts as an agent it records the **full receivable and payable but only net revenue**. That inflates receivables and DSO mechanically, without any corresponding hit to net operating cash flow — so the headline 301 days is a weaker signal than it looks. Spruce Point's stronger point is the **cash conversion gap**: USD 148.5m of operating cash flow through September against guidance Spruce Point puts at USD 300–400m.
+- **Other flags restated:** more than **USD 1.1bn of debt-funded acquisitions since 2022**, a **USD 750m convertible** issued in November, KPMG's decades-long tenure, and the **2009 restatement** over overstated receivables. Market cap quoted at **USD 4.91bn** in the digest, above the USD 4.33bn in the December report.
+
+_Source: The Bear Cave #355, 6 December 2026; original Spruce Point report 1 December 2026. The agent-vs-principal read is mine, not Spruce Point's._

@@ -20,3 +20,14 @@ The thesis, as summarised by Black Styx:
 - **Insider signals.** A summer 2026 capital raise and a **KKR sell-down at a steep discount** are flagged as signs of risk.
 
 _Source: Grizzly Research via Black Styx Capital campaign notification, 2 December 2026. Summary originally produced by Black Styx using AI._
+
+## Update on 2026-12-06 (The Bear Cave #355 digest)
+
+The Bear Cave's newsletter #355 fleshes out the Grizzly thesis above with the numbers behind the "weak underlying business" claim:
+
+- **Growth is far below the share price.** Total operating performance grew only about **5.5% from 2023 to 2025**, and 2026 guidance has been cut from **EUR 1.6–1.7bn to EUR 1.4bn**.
+- **SARah, quantified.** The EUR 816m military reconnaissance programme, signed 2013 and originally due fully operational in **2019**, is now expected to reach full capability in **late 2026**. OHB excluded the related **EUR 37.5m provision** from adjusted EBITDA.
+- **SATCOMBw 4 is the whole thesis.** The military communications contract is reported at about **EUR 15bn**; OHB and **Rheinmetall** have submitted a joint bid. Valuation therefore hinges on one award.
+- **Company response:** OHB called the report an "incomplete and misleading picture."
+
+_Source: The Bear Cave #355, 6 December 2026; original Grizzly report 2 December 2026._
