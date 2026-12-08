@@ -26,3 +26,15 @@ Independent researcher Lauren Balik published on AppLovin (NASDAQ: APP — $107 
 | 2026-11-03 | USD 245.51 | USD 245.51 |
 
 _Source: Tiingo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Update on 2026-12-08
+
+Black Styx Capital campaign notification (received 18:35 UTC) for a **Culper Research** short, published **08 Dec 2026, 18:27**, market cap **USD 128.898bn**. Culper alleges that AppLovin's AXON e-commerce pixel growth is driven by thousands of shell/scam storefronts, largely tied to China/Hong Kong and Southeast Asian crime networks:
+
+- **64% of 21,727 AXON-pixel sites** are alleged to be scams/shells.
+- Many mask their origins via **U.S. maildrops**; networks such as **Storm Media / Peak21** are implicated.
+- Culper argues reported success is inflated by low-trust sites, poor KYC and opaque geographic revenue reporting, implying the e-commerce growth narrative is unsustainable and shares should fall.
+
+Latest close before the notification: **USD 389.04** on 2026-12-07 (Tiingo end-of-day).
+
+_The summary was produced by AI from Culper's report; Black Styx Capital disclaims liability, and the full report sits behind its login._
