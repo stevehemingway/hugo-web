@@ -1,0 +1,29 @@
+---
+title: 'ERock, Inc. ($EROC)'
+date: '2026-12-10T16:24:33+00:00'
+tags: [analyst/wolfpack-research, focus/security, market/nyse, potential/short, sector/energy, thesis/fraud, thesis/management]
+type: stock
+ticker: EROC
+draft: true
+---
+# ERock, Inc. ($EROC)
+
+Wolfpack Research discloses a short in ERock (NYSE: EROC, USD 7.65 at the last close, market cap 2.115bn as stated in the notification). ERock supplies utility-grade onsite natural-gas power for data centres and other critical sites.
+
+- Wolfpack alleges management failed to inform investors that its **largest backlog item — an unnamed "Customer A" — was cut by roughly 60%**, from about **1.2 GW / USD 1bn to 486 MW / USD 400m**.
+- Wolfpack claims **Customer A is Vistra**, and that ERock's **3 December press release reframed the reduced order as a new win** while also saying it was already in backlog.
+- It argues **Q3 2026 commentary was misleading** even though permitting evidence of the cut was available.
+- Wolfpack expects **insider selling after the 7 December lock-up** and flags potential **Texas policy risks** as pressure on estimates and the share price.
+
+_Summary source: Black Styx Capital campaign notification received 2026-12-10 16:24 UTC. The summary was produced by AI from Wolfpack Research's report; Black Styx Capital disclaims liability and the full report sits behind its login._
+
+## Closing prices
+
+| Date | Close | Adj close |
+| --- | --- | --- |
+| 2026-06-10 | USD 18.75 | USD 18.75 |
+| 2026-12-09 | USD 7.65 | USD 7.65 |
+
+_EROC began trading on 10 June 2026, so no 2025 close exists; the first row is its first close._
+
+_Source: Tiingo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
