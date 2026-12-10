@@ -30,3 +30,13 @@ Recorded by the watcher: **SMCI** was mentioned in *The Bear Cave #352, 15 Novem
 Noted under News of the Week. Super Micro said it was cooperating with authorities and that Megaspeed, where Alice Huang previously worked, had never been a customer. This follows reporting that US prosecutors are examining whether entities linked to Alice Huang helped smuggle Super Micro products into China.
 
 _Source: The Bear Cave #352, 15 November 2026._
+
+## Update on 2026-12-10
+
+Black Styx Capital campaign notification (received 20:16 UTC) for a **Morpheus Research** short, published **10 Dec 2026, 18:29**, market cap **USD 15.740bn**. Morpheus rejects management's claims of non-involvement in a **USD 2.5bn China chip-smuggling scheme**, citing:
+
+- Neighbour accounts suggesting an **FBI raid at CEO Charles Liang's home**.
+- Court filings indicating **additional unnamed subjects and premises**, and government references to **multiple unindicted co-conspirators**.
+- An alleged ongoing federal investigation into Super Micro and its executives, with Liang likely central and investors not fully informed.
+
+_The summary was produced by AI from Morpheus Research's report; Black Styx Capital disclaims liability and the full report sits behind its login._
