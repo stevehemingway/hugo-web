@@ -31,8 +31,7 @@ Together these undisclosed lawsuits paint a dire picture of a company facing a t
 
 **A copy of the report can be downloaded [here](https://blueorcacapital.us17.list-manage.com/track/click?u=4c863a1e0ae8bd65774e07cc9&id=1e54620ba7&e=db7c827df2 "Click to open https://blueorcacapital.us17.list-manage.com/track/click?u=4c863a1e0ae8bd65774e07cc9&id=1e54620ba7&e=db7c827df2").**
 
-<<<<<<< HEAD:stocks/SGML.md
-## Blue Orca us aksi bearish:
+## Blue Orca is also bearish:
 
 # Blue Orca is Short Sigma Lithium Corporation (NASDAQ: SGML)
  
@@ -56,7 +55,6 @@ For all media inquiries, please contact Blue Orca directly at media@blueorcacapi
 =======
 NOT AVAILABLE FOR SHORT SALE
 
->>>>>>> b13a364 (few m4 files.):stocks/SGML.m4
 
 ## Closing prices
 
