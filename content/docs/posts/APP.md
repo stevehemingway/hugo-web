@@ -38,3 +38,9 @@ Black Styx Capital campaign notification (received 18:35 UTC) for a **Culper Res
 Latest close before the notification: **USD 389.04** on 2026-12-07 (Tiingo end-of-day).
 
 _The summary was produced by AI from Culper's report; Black Styx Capital disclaims liability, and the full report sits behind its login._
+
+## Update on 2026-12-13
+
+Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock rose 2.3% before publication and rallied a further 12.7% against the thesis to **USD 448.530**. The short stands at **−15.3%** from the assumed entry at USD 389.040. No campaign on the platform hit an exit this week.
+
+_Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._

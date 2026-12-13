@@ -27,3 +27,9 @@ _Summary source: Black Styx Capital campaign notification received 2026-12-10 16
 _EROC began trading on 10 June 2026, so no 2025 close exists; the first row is its first close._
 
 _Source: Tiingo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Update on 2026-12-13
+
+Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock fell 4.6% before publication and a further 10.4% to **USD 6.540**. The short stands at **+14.5%** from the assumed entry at USD 7.650. No campaign on the platform hit an exit this week.
+
+_Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._

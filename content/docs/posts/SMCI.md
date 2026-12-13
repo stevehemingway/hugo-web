@@ -40,3 +40,9 @@ Black Styx Capital campaign notification (received 20:16 UTC) for a **Morpheus R
 - An alleged ongoing federal investigation into Super Micro and its executives, with Liang likely central and investors not fully informed.
 
 _The summary was produced by AI from Morpheus Research's report; Black Styx Capital disclaims liability and the full report sits behind its login._
+
+## Update on 2026-12-13
+
+Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock fell 6.3% before publication and a further 3.5% to **USD 21.580**. The short stands at **+9.6%** from the assumed entry at USD 23.870. No campaign on the platform hit an exit this week.
+
+_Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._

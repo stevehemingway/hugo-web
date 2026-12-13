@@ -25,3 +25,9 @@ _Summary source: Black Styx Capital campaign notification received 2026-12-09 13
 | 2026-12-09 | EUR 37.66 | EUR 37.66 |
 
 _Source: Yahoo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Update on 2026-12-13
+
+Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock fell 1.0% before publication and a further 0.8% to **EUR 37.370**. The short stands at **+1.8%** from the assumed entry at EUR 38.070. No campaign on the platform hit an exit this week.
+
+_Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._

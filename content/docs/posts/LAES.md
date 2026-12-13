@@ -44,3 +44,9 @@ On Dec 4 convicted securities fraudster Martin Shkreli alleged (unsubstantiated,
 Black Styx logged the campaign on 7 Dec 2026 14:35 (market cap $753m, short). Their AI-written summary adds that the dilution sits alongside related-party dealings and a dual-class structure concentrating control.
 
 Fugazi Research considers LAES uninvestable at any price above zero.
+
+## Update on 2026-12-13
+
+Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock rose 4.9% before publication but fell 4.7% back to **USD 3.370**, leaving the short flat at **0.0%** from the assumed entry at USD 3.370. No campaign on the platform hit an exit this week.
+
+_Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._
