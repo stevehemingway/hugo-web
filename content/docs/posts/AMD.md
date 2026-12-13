@@ -53,3 +53,9 @@ laws and regulations".
 
 *Summary source: Hunterbrook Media newsletter received 2026-11-20 13:03 UTC. Hunterbrook
 Capital is short $AMD; the note above covers a separate Bear Cave short thesis.*
+
+## Mentioned in the roundup — 2026-12-13
+
+Recorded by the watcher: **AMD** was mentioned in *The Bear Cave #356, 13 December 2026*, which lists "Problems at AMD (AMD)" among the last premium articles for paid readers. No new claims about AMD in this issue.
+
+_Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._

@@ -44,3 +44,9 @@ _The summary was produced by AI from Culper's report; Black Styx Capital disclai
 Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock rose 2.3% before publication and rallied a further 12.7% against the thesis to **USD 448.530**. The short stands at **−15.3%** from the assumed entry at USD 389.040. No campaign on the platform hit an exit this week.
 
 _Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._
+
+## Mentioned in the roundup — 2026-12-13
+
+Recorded by the watcher: **APP** featured in *The Bear Cave #356, 13 December 2026*, under New Activist Short Reports. Of 21,727 websites using AXON, Culper classified **14,062** as suspicious, inactive or unreliable, and estimates they accounted for **79% of the increase since June** while net additions of established U.S. online retailers fell from 213 in June to 60 in November. It links **789 storefronts** to fraud-associated organisations via addresses, agents or contact details, some using a Denver mailbox connected to businesses Colorado's attorney general sued in May. Bear Cave notes the figures concern website counts and do not establish how much revenue the flagged sites generate.
+
+_Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._

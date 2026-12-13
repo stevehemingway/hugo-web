@@ -35,3 +35,9 @@ The luxury brand has seen its cash position fall from $2.3 billion to just $42 m
 | 2026-11-04 | USD 144.90 | USD 144.90 |
 
 _Source: Tiingo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Mentioned in the roundup — 2026-12-13
+
+Recorded by the watcher: **RH** was mentioned in *The Bear Cave #356, 13 December 2026*, under News of the Week. The newsletter suggested RH "appears desperate for cash", recalling Hunterbrook's earlier investigation into how debt-funded share buybacks, an expensive overseas expansion and mounting inventory had strained the finances of Gary Friedman's business.
+
+_Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._

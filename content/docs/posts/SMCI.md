@@ -46,3 +46,9 @@ _The summary was produced by AI from Morpheus Research's report; Black Styx Capi
 Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock fell 6.3% before publication and a further 3.5% to **USD 21.580**. The short stands at **+9.6%** from the assumed entry at USD 23.870. No campaign on the platform hit an exit this week.
 
 _Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._
+
+## Mentioned in the roundup — 2026-12-13
+
+Recorded by the watcher: **SMCI** featured in *The Bear Cave #356, 13 December 2026*, under New Activist Short Reports. Bear Cave adds that more senior executives may be under investigation than disclosed: neighbours' accounts and dated messages suggest the FBI searched a home on CEO Liang's street in March, though another SMCI executive lived just doors away; court filings refer to other unnamed people. Super Micro said on 8 December it "has never been a target of this investigation" and that an independent review supported its compliance personnel's conduct.
+
+_Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._

@@ -33,3 +33,9 @@ _Source: Tiingo end-of-day. Prices are unadjusted; the adjusted column incorpora
 Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock fell 4.6% before publication and a further 10.4% to **USD 6.540**. The short stands at **+14.5%** from the assumed entry at USD 7.650. No campaign on the platform hit an exit this week.
 
 _Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._
+
+## Mentioned in the roundup — 2026-12-13
+
+Recorded by the watcher: **EROC** featured in *The Bear Cave #356, 13 December 2026*, under New Activist Short Reports. Bear Cave adds that permit records show planned capacity fell from about **1,200 MW to 486 MW**, cutting the equipment order by **USD 600m** from nearly USD 1bn to USD 400m; including the cut, quarterly backlog would have fallen **41%** versus the reported 6%. ERock said the report contained factual errors and "misleading" conclusions and defended its backlog disclosures.
+
+_Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._

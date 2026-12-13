@@ -42,3 +42,9 @@ Former employees testify that the company’s previous healthcare data platform,
 Clinical geneticists and industry experts have expressed concerns that GeneDx’s tests do not offer superior accuracy compared to competitors, and the company lacks any sustainable competitive advantage in the marketplace.
 
 GeneDx is facing internal morale issues after Katherine Stueland laid off more than half of the company’s staff. Many former employees cite nepotism and favoritism towards ex-Invitae employees.
+
+## Mentioned in the roundup — 2026-12-13
+
+Recorded by the watcher: **WGS** was mentioned in *The Bear Cave #356, 13 December 2026*, under Notable Departures. The Chief Technology and Innovation Officer will step down on **23 January**, about seven months after the company announced his move from operations into technology and innovation. This follows November's announcement that the CEO would step down and leave the board, with Quanterix's former CEO expected to take over by 15 December.
+
+_Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._

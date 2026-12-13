@@ -31,3 +31,9 @@ _Source: Yahoo end-of-day. Prices are unadjusted; the adjusted column incorporat
 Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock fell 1.0% before publication and a further 0.8% to **EUR 37.370**. The short stands at **+1.8%** from the assumed entry at EUR 38.070. No campaign on the platform hit an exit this week.
 
 _Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._
+
+## Mentioned in the roundup — 2026-12-13
+
+Recorded by the watcher: **FME** featured in *The Bear Cave #356, 13 December 2026*, under New Activist Short Reports. Bear Cave adds detail to Viceroy's case: commercially insured patients are roughly **10% of patients but generate more than all of the company's profits**; court rulings have let employer health plans pay less for dialysis, and reduced payments for just 1,000–2,000 patients have already cut annual earnings by about **EUR 90m**. It estimates patients receiving American Kidney Fund assistance contribute about **EUR 900m, or 42%, of operating profits**, and that pressure on those payments could leave Fresenius unable to cover its 2027 dividend from cash flow. Fresenius rejected the allegations as a "distorted picture of the company and its business activities."
+
+_Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._

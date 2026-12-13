@@ -50,3 +50,9 @@ Fugazi Research considers LAES uninvestable at any price above zero.
 Black Styx *Weekly Styx Update*, calendar week 50 (7–13 Dec 2026): the stock rose 4.9% before publication but fell 4.7% back to **USD 3.370**, leaving the short flat at **0.0%** from the assumed entry at USD 3.370. No campaign on the platform hit an exit this week.
 
 _Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated by Black Styx._
+
+## Mentioned in the roundup — 2026-12-13
+
+Recorded by the watcher: **LAES** featured in *The Bear Cave #356, 13 December 2026*, under New Activist Short Reports. Bear Cave restates Fugazi's figures and adds that SEALSQ's subsequent business update forecast **at least USD 28.5m in 2026 revenue and USD 45m–55m in 2027**, citing new products, acquisitions and agreements with Texas Instruments.
+
+_Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._
