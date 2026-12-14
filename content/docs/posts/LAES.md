@@ -56,3 +56,9 @@ _Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated 
 Recorded by the watcher: **LAES** featured in *The Bear Cave #356, 13 December 2026*, under New Activist Short Reports. Bear Cave restates Fugazi's figures and adds that SEALSQ's subsequent business update forecast **at least USD 28.5m in 2026 revenue and USD 45m–55m in 2027**, citing new products, acquisitions and agreements with Texas Instruments.
 
 _Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._
+
+## Update on 2026-12-14
+
+Black Styx issued an **exit signal** for the Fugazi Research short campaign on 14 December 2026 (exit price **USD 3.95**, exit time 15:15). Their proprietary risk monitor flagged the risk-reward profile as having shifted beyond its calibrated thresholds; total return on the campaign is stated as **-17.1%**.
+
+_Source: Black Styx Capital exit notification, 14 December 2026. Returns and timings are as stated by Black Styx._
