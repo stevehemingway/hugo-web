@@ -23,3 +23,12 @@ Partners Group tells investors its private-credit software exposure is “less t
 Importantly, we do not see the same irregular valuation patterns we saw in Partners Group in the filings of its largest US and European peers. We see attention to Partners Group’s evergreen funds and their valuation marks as a severe risk to the company’s fund-raising ability and long-term financial health.
 
 Updated by Steve, 2026-04-29
+## Update on 2026-12-15 (Grizzly Research — short PGHN again)
+
+**Grizzly Research** published a new investigative report, *Grizzly Research is Short Partners Group — Where "Fully Realized Above Marks" Becomes a 21% Loss*, on 15 December 2026 (<https://grizzlyreports.com/pghn2/>). It targets Partners Group's claim that its **Green DC Lux Co (atNorth)** stake was "fully realized in Q1 2026, above the previous valuation marks," after Partners Group had earlier highlighted more than 30% annualized returns and a 2.5x multiple on the exit.
+
+- **What the SEC filings show.** New SEC filings for Partners Group's flagship US private equity fund carried the atNorth position at a **USD 381m fair value as of 31 March 2026**, and it was only fully exited by **30 September** at an approximate **USD 121m sale price** against a roughly **USD 153m cost basis** — implying a **realized loss of more than 20%**.
+- **The firm's explanation.** Partners Group attributes the discrepancy to an **administrative error by State Street** in the US filings. Grizzly rejects that as implausible given Partners Group's own earlier statements and the September closing confirmed by the buyers.
+- **Context.** The episode adds to scrutiny of the firm's valuation practices amid redemption gates on its evergreen funds — the same funds Grizzly's April 2026 report (see above) flagged as potentially severely mismarked.
+
+_Source: Grizzly Research, "Grizzly Research is Short Partners Group (Again)", 15 December 2026, <https://grizzlyreports.com/pghn2/>, received 15 December 2026 08:13Z._
