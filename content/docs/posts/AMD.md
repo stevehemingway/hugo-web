@@ -5,7 +5,7 @@ tags: [analyst/bear-cave, analyst/hunterbrook-media, focus/security, market/nasd
 type: stock
 ticker: AMD
 draft: false
-updated: 2026-11-20
+updated: 2026-12-16
 ---
 # Advanced Micro Devices, Inc. ($AMD)
 
@@ -59,3 +59,15 @@ Capital is short $AMD; the note above covers a separate Bear Cave short thesis.*
 Recorded by the watcher: **AMD** was mentioned in *The Bear Cave #356, 13 December 2026*, which lists "Problems at AMD (AMD)" among the last premium articles for paid readers. No new claims about AMD in this issue.
 
 _Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._
+
+## Update on 2026-12-16 (Black Styx exit signal — short closed at +14.5%)
+
+Black Styx issued an **exit signal** for the **Bear Cave** short campaign on AMD
+(campaign published 19 November 2026, 15:31) at **19:15 on 16 December 2026**, exit
+price **USD 453.06**. Total return on the campaign is stated as **+14.5%**; the exit
+notice does not repeat the entry price, and that return implies an assumed entry near
+USD 530 (453.06 ÷ 1.145), above the 490.26 close on publication day. As with the LAES
+and SoftBank exits earlier this week, the trigger was their proprietary risk monitor
+crossing its calibrated thresholds, not a change in the thesis.
+
+_Source: Black Styx Capital exit notification, received 16 December 2026 19:03Z. Returns and timings are as stated by Black Styx._
