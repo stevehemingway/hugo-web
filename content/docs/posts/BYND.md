@@ -49,3 +49,9 @@ _Source: Fugazi Research, "BYND: Fake Profits & Fake Meat", 17 December 2026, <h
 | 2026-12-16 | USD 8.15 | USD 8.15 |
 
 _Source: Tiingo end-of-day via closes. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Black Styx campaign — 2026-12-17
+
+Black Styx logged a new **Fugazi Research** short campaign on BYND on 17 December 2026 (report published 13:35; market cap **USD 152.86m**; ticker Nasdaq Global Select Market: $BYND). Their AI-written summary of the Fugazi report restates the USD 219m 2025 net profit against the USD 548.7m noncash debt-restructuring gain, the USD 333.6m operating loss, declining demand, continued cash burn, dilution from debt-for-equity exchanges and secured creditors ranking ahead of common shareholders; it also flags unresolved internal-control weaknesses and European related-party dealings without claiming misconduct.
+
+_Source: Black Styx Capital new-campaign notification, received 17 December 2026 14:46Z._
