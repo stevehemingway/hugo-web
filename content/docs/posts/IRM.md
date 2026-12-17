@@ -47,3 +47,9 @@ Recorded by the watcher: **IRM** was mentioned in *Weekly Styx Update, 15 Novemb
 Listed in the Active Campaigns table as a **J Capital Research** short, with a campaign return of 1.4% (7.6% market-adjusted) as at the week ending 15 November 2026.
 
 _Source: Weekly Styx Update, 15 November 2026 (Week 46, reporting period 9–15 November 2026)._
+
+## Update on 2026-12-17
+
+Black Styx issued an **exit signal** for the **J Capital Research** short campaign on IRM (campaign published 28 October 2026, 15:53; market cap USD 34.46bn) at **14:45 on 17 December 2026**, exit price **USD 112.19**. Total return on the campaign is stated as **+2.7%**. As with the other exits this week, the trigger was their proprietary risk monitor crossing its calibrated thresholds, not a change in the thesis.
+
+_Source: Black Styx Capital exit notification, received 17 December 2026 14:40Z. Returns and timings are as stated by Black Styx._
