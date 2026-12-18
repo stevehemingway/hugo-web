@@ -5,7 +5,7 @@ tags: [analyst/culper-research, analyst/fuzzy-panda-research, analyst/lauren-bal
 type: stock
 ticker: APP
 draft: false
-updated: 2026-02-28
+updated: 2026-12-18
 ---
 # AppLovin ($APP)
 
@@ -50,3 +50,9 @@ _Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated 
 Recorded by the watcher: **APP** featured in *The Bear Cave #356, 13 December 2026*, under New Activist Short Reports. Of 21,727 websites using AXON, Culper classified **14,062** as suspicious, inactive or unreliable, and estimates they accounted for **79% of the increase since June** while net additions of established U.S. online retailers fell from 213 in June to 60 in November. It links **789 storefronts** to fraud-associated organisations via addresses, agents or contact details, some using a Denver mailbox connected to businesses Colorado's attorney general sued in May. Bear Cave notes the figures concern website counts and do not establish how much revenue the flagged sites generate.
 
 _Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._
+
+## Update on 2026-12-18
+
+Black Styx issued an **exit signal** for the **Culper Research** short campaign on APP (campaign published 8 December 2026, 18:27; market cap USD 128.898bn) at **15:30 on 18 December 2026**, exit price **USD 481.35**. Total return on the campaign is stated as **-23.7%** — a loss, consistent with the assumed entry of USD 389.04 on 7 December. The trigger was their proprietary risk monitor crossing its calibrated thresholds, not a change in the thesis.
+
+_Source: Black Styx Capital exit notification, received 18 December 2026 15:26Z. Returns and timings are as stated by Black Styx._
