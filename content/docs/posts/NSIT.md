@@ -5,7 +5,7 @@ tags: [analyst/spruce-point, focus/security, market/united-states, potential/sho
 type: stock
 ticker: NSIT
 draft: true
-updated: 2026-12-01
+updated: 2026-12-18
 ---
 # Insight Enterprises, Inc. ($NSIT)
 
@@ -31,3 +31,9 @@ The Bear Cave's free digest (newsletter #355) adds concrete figures to the Spruc
 - **Other flags restated:** more than **USD 1.1bn of debt-funded acquisitions since 2022**, a **USD 750m convertible** issued in November, KPMG's decades-long tenure, and the **2009 restatement** over overstated receivables. Market cap quoted at **USD 4.91bn** in the digest, above the USD 4.33bn in the December report.
 
 _Source: The Bear Cave #355, 6 December 2026; original Spruce Point report 1 December 2026. The agent-vs-principal read is mine, not Spruce Point's._
+
+## Update on 2026-12-18
+
+Black Styx issued an **exit signal** for the **Spruce Point Capital Management** short campaign on NSIT (campaign published 1 December 2026, 14:27; market cap USD 4.329bn) at **16:45 on 18 December 2026**, exit price **USD 172.94**. Total return on the campaign is stated as **-15.1%** — a loss. The exit notice does not repeat the entry price; that return implies an assumed entry near USD 150.25 (172.94 ÷ 1.151). The trigger was their proprietary risk monitor crossing its calibrated thresholds, not a change in the thesis.
+
+_Source: Black Styx Capital exit notification, received 18 December 2026 16:39Z. Returns and timings are as stated by Black Styx._
