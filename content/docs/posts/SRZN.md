@@ -7,7 +7,7 @@ tickers: [SRZN]
 analyst: shortfinder
 source: 2026-11-24
 draft: false
-updated: 2026-11-29
+updated: 2026-12-18
 ---
 
 # Surrozen, Inc. (SRZN)
@@ -47,3 +47,9 @@ _Summary as supplied in the Black Styx campaign notification; the underlying rep
 ## Update on 2026-11-29
 
 Weekly Styx Update (Week 48, reporting 23–29 Nov): campaign still active, short stands at −2.5% since the assumed entry at US$31.03; shares edged up another 0.4% to US$31.80 after a 2.1% pre-publication rise. The whole book went yellow as the Nasdaq rallied 6.68%. Shortfinder's stated target remains US$24.75 through S-3 effectiveness.
+
+## Update on 2026-12-18
+
+Black Styx issued an **exit signal** for the **Shortfinder** short campaign on SRZN (campaign published 24 November 2026, 14:03; market cap USD 650.270m) at **18:30 on 18 December 2026**, exit price **USD 34.93**. Total return on the campaign is stated as **-12.6%** — a loss, consistent with the assumed entry of USD 31.03 (34.93 ÷ 31.03 = +12.6%). The trigger was their proprietary risk monitor crossing its calibrated thresholds, not a change in the thesis. The stock ends the campaign above its entry price, with Shortfinder's USD 24.75 target never reached.
+
+_Source: Black Styx Capital exit notification, received 18 December 2026 18:27Z. Returns and timings are as stated by Black Styx._
