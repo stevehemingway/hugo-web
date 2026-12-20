@@ -80,4 +80,6 @@ Market cap is given as **EUR 1.78bn** on 22 November, above the EUR 1.541bn at p
 
 Black Styx issued an **exit signal** for the **NINGI Research LLC** short campaign on DEZ (campaign published 18 November 2026, 08:15; market cap EUR 1.541bn) at **12:15 on 18 December 2026**, exit price **EUR 8.85**. Total return on the campaign is stated as **+3.9%**; the exit notice does not repeat the entry price, and that return implies an assumed entry near EUR 9.21 (8.85 ÷ 0.961), above the 18 November close of EUR 8.38. The trigger was their proprietary risk monitor crossing its calibrated thresholds, not a change in the thesis.
 
+_Weekly Styx Update (Week 51, 20 December 2026) confirms the assumed entry as EUR 9.205 on 17 November 2026, after a 10.4% fall before publication._
+
 _Source: Black Styx Capital exit notification, received 18 December 2026 12:27Z. Returns and timings are as stated by Black Styx._

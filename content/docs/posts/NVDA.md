@@ -5,7 +5,7 @@ tags: [analyst/me, focus/security, market/united-states, potential/short, sector
 type: stock
 ticker: NVDA
 draft: false
-updated: 2026-12-01
+updated: 2026-12-18
 ---
 # Nvidia Corp
 Bear thesis: these things are used to mine bitcoin. Bitcoin is going out of fashion.
@@ -37,3 +37,9 @@ Black Styx exit notification for the Muddy Waters Research campaign on NVDA, pub
 - **Reason:** BlackStyx proprietary risk monitor exit signal. No thesis change.
 
 _Source: Black Styx Capital campaign notification, 1 December 2026._
+
+## Update on 2026-12-18
+
+Weekly Styx Update (Week 51, 20 December 2026) records the **Muddy Waters Research** short campaign on NVDA closing with a **system exit on Friday 18 December 2026** at **USD 139.010**. Campaign return is stated as **+11.0%** (investor return +9.2%). The campaign had been reopened by the prior week's system update and ran just over a month from the **USD 156.140 assumed entry on 16 November 2026**, standing at +18.3% at the previous week's check. The BlackStyx risk system executed a disciplined technical exit once the gains had faded.
+
+_Source: Black Styx Weekly Styx Update, Week 51, 20 December 2026. Returns, prices and timings as stated by Black Styx._

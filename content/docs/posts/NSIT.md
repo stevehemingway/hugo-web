@@ -36,4 +36,6 @@ _Source: The Bear Cave #355, 6 December 2026; original Spruce Point report 1 Dec
 
 Black Styx issued an **exit signal** for the **Spruce Point Capital Management** short campaign on NSIT (campaign published 1 December 2026, 14:27; market cap USD 4.329bn) at **16:45 on 18 December 2026**, exit price **USD 172.94**. Total return on the campaign is stated as **-15.1%** — a loss. The exit notice does not repeat the entry price; that return implies an assumed entry near USD 150.25 (172.94 ÷ 1.151). The trigger was their proprietary risk monitor crossing its calibrated thresholds, not a change in the thesis.
 
+_Weekly Styx Update (Week 51, 20 December 2026) confirms the assumed entry as USD 150.270 on 30 November 2026, consistent with the implied figure above._
+
 _Source: Black Styx Capital exit notification, received 18 December 2026 16:39Z. Returns and timings are as stated by Black Styx._
