@@ -5,6 +5,7 @@ tags: [analyst/wolfpack-research, focus/security, market/nyse, potential/short, 
 type: stock
 ticker: EROC
 draft: true
+updated: 2026-12-21
 ---
 # ERock, Inc. ($EROC)
 
@@ -39,3 +40,9 @@ _Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated 
 Recorded by the watcher: **EROC** featured in *The Bear Cave #356, 13 December 2026*, under New Activist Short Reports. Bear Cave adds that permit records show planned capacity fell from about **1,200 MW to 486 MW**, cutting the equipment order by **USD 600m** from nearly USD 1bn to USD 400m; including the cut, quarterly backlog would have fallen **41%** versus the reported 6%. ERock said the report contained factual errors and "misleading" conclusions and defended its backlog disclosures.
 
 _Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._
+
+## Update on 2026-12-21
+
+Black Styx issued an **exit signal** for the **Wolfpack Research** short campaign on EROC (campaign published 10 December 2026, 14:59; market cap USD 2.115bn) at **14:30 on 21 December 2026**, exit price **USD 8.43**. Total return on the campaign is stated as **-10.5%** — a loss. The exit notice does not repeat the entry price; that return implies an assumed entry near USD 7.63 (8.43 ÷ 1.105), a touch below the USD 7.650 assumed entry given in the Weekly Styx Update on 13 December (which would imply -10.2%). The trigger was their proprietary risk monitor crossing its calibrated thresholds, not a change in the thesis.
+
+_Source: Black Styx Capital exit notification, received 21 December 2026 14:38Z. Returns and timings are as stated by Black Styx._
