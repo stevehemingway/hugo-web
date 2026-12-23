@@ -5,7 +5,7 @@ tags: [analyst/hindenburg-research, focus/security, potential/short, sector/it, 
 type: stock
 ticker: SMCI
 draft: false
-updated: 2026-02-28
+updated: 2026-12-23
 ---
 # Super Micro ($SMCI)
 
@@ -52,3 +52,9 @@ _Source: Black Styx Weekly Styx Update, 13 December 2026. Returns are as stated 
 Recorded by the watcher: **SMCI** featured in *The Bear Cave #356, 13 December 2026*, under New Activist Short Reports. Bear Cave adds that more senior executives may be under investigation than disclosed: neighbours' accounts and dated messages suggest the FBI searched a home on CEO Liang's street in March, though another SMCI executive lived just doors away; court filings refer to other unnamed people. Super Micro said on 8 December it "has never been a target of this investigation" and that an independent review supported its compliance personnel's conduct.
 
 _Source: The Bear Cave #356, <https://thebearcave.substack.com/p/the-bear-cave-356>._
+
+## Update on 2026-12-23
+
+Black Styx issued an **exit signal** for the **Morpheus Research** short campaign on SMCI (campaign published 10 December 2026, 18:29; market cap USD 15.740bn) at **15:00 on 23 December 2026**, exit price **USD 26.78**. Total return on the campaign is stated as **-12.2%** — a loss for the short, as the shares rose. The return is consistent with the assumed entry of USD 23.870 given in the Weekly Styx Update on 13 December (26.78 ÷ 1.122 ≈ 23.87), when the short stood at +9.6% with the stock at USD 21.580. The trigger was their proprietary risk monitor crossing its calibrated thresholds, not a change in the thesis.
+
+_Source: Black Styx Capital exit notification, received 23 December 2026 14:50Z. Returns and timings are as stated by Black Styx._
