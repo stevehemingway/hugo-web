@@ -27,3 +27,13 @@ _Summary from the Hit Hawk Research mail "UmweltBank AG: A Green Wrapper Around 
 | 2026-12-22 | EUR 3.22 | EUR 3.22 |
 
 _Source: Yahoo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Black Styx campaign — 2026-12-23
+
+Black Styx logged the **HitHawk Research** short campaign on UBK the same morning the note above was taken (report published 23 December 2026 08:46 UTC; market cap **EUR 143.0m**; XETRA: $UBK).
+
+Their AI-written summary restates the note's core points — cost-income ratio 93.5%, ~1.5% annualised ROE, EUR 39.7m of unrealised bond losses, reserve releases, intragroup property transactions and an unquantified provisioning-method change — and adds expensive deposit funding, limited capital headroom, deteriorating renewable-energy economics and real-estate credit risks.
+
+It also puts numbers on the near-term test: HitHawk forecasts **2026 pre-tax earnings of EUR 8–9m** against management guidance of **EUR 12.5–17.5m**, and expects continued share-price deterioration rather than fraud or imminent insolvency.
+
+_Source: Black Styx Capital new-campaign notification, received 23 December 2026 09:23Z. The summary was produced by AI from the HitHawk report and Black Styx disclaims liability for it._
