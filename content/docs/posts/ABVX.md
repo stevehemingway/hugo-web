@@ -5,7 +5,7 @@ tags: [analyst/scorpion-capital, focus/security, market/nasdaq, potential/short,
 type: stock
 ticker: ABVX
 draft: false
-updated: 2026-12-02
+updated: 2026-12-28
 ---
 # Abivax SA ($ABVX)
 
@@ -51,3 +51,19 @@ So the short has gone wrong: ABVX now trades above where it stood before the rep
 Worth separating two things: Scorpion's thesis may still be right on the science (this note's 22 November update recorded Abivax's pushback as a denial without supporting data), but being right slowly against a rising price is an expensive way to hold a short. The 11-month investigation and four scientific abstracts have not, in five weeks of trading, translated into a market verdict.
 
 *Source: Black Styx Capital exit notification, received 2 December 2026 19:22. Black Styx disclaims liability for the AI-produced summary in its notifications.*
+
+## Update on 2026-12-23
+
+The *Weekly Styx Update* for calendar week 52 (21–27 December 2026) records a **second system exit** on the Scorpion Capital short of ABVX: **Wednesday 23 December 2026** at **US$79.750**, campaign return **−4.8%**, investor return **−15.0%**.
+
+What the digest adds to this note:
+
+- The assumed entry is given as **US$76.100 on 19 November 2026** — the day before publication — after an 8.9% pre-publication fall. That is the same entry implied by the 2 December exit figure recorded above (US$86.35, −13.5%: 76.10 × 1.135 ≈ 86.35), and by the 23 December exit (76.10 × 1.048 ≈ 79.75).
+- The digest describes the short as running "about five weeks" from that entry and standing at **−1.2%** at the previous week's check, which agrees with the 18 December close of US$77.05. It therefore treats the campaign as continuously open through December, so the 2 December signal appears to have been followed by a reopening rather than the end of the position — the 18 December digest recorded the same pattern on NVDA.
+- The US$79.750 exit price is an intraday fill: ABVX closed at US$81.85 that day.
+
+The gap between −4.8% campaign return and −15.0% investor return is the usual one: the investor figure is measured from the price at publication, after the pre-publication fall.
+
+No new fundamental argument is offered; the exit is the risk monitor's technical signal, as in December.
+
+*Source: Black Styx Weekly Styx Update, calendar week 52 (21–27 December 2026), received 28 December 2026 00:51Z. Closing prices checked against Yahoo Finance end-of-day.*
