@@ -5,6 +5,7 @@ tags: [analyst/fugazi-research, focus/security, market/united-states, potential/
 type: stock
 ticker: REED
 draft: true
+updated: 2026-12-28
 ---
 # Reed's, Inc. ($REED)
 
@@ -37,3 +38,13 @@ _Summary from the Fugazi Research post "REED: China Controlled Beer-Bellied Grin
 | 2026-12-21 | USD 5.05 | USD 5.05 |
 
 _Source: Tiingo end-of-day. Prices are unadjusted; the adjusted column incorporates splits and dividends._
+
+## Update on 2026-12-28
+
+Black Styx has issued an **exit signal** on the Fugazi Research short of Reed's (campaign published 22 December 2026, 14:35; market cap USD 148.0m) at **17:15 on 28 December 2026**, exit price **USD 6.13**. Total return on the campaign is stated as **−21.3%** — a loss.
+
+The exit notice gives no entry price. The stated return implies an assumed entry of about **USD 5.05** (6.13 ÷ 1.213 = 5.054), which is exactly the **21 December close**; the campaign therefore appears to be measured from the close before publication, not from the USD 4.84 intraday print on publication day.
+
+Price path since the report, per the daily closes: USD 5.05 (21 Dec), 5.26 (22 Dec), 5.30 (23 Dec), 5.62 (24 Dec) — the stock has risen through the short rather than fallen. As with the other Black Styx exits, the trigger is the proprietary risk monitor crossing its calibrated thresholds; no change to the thesis is offered, and Fugazi's remaining claims are untouched by the signal.
+
+*Source: Black Styx Capital exit notification, received 28 December 2026 17:14Z. Returns and timings as stated by Black Styx; closes from Tiingo end-of-day.*
