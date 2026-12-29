@@ -5,7 +5,7 @@ tags: [analyst/grizzly-research, focus/security, market/germany, potential/short
 type: stock
 ticker: OHB
 draft: true
-updated: 2026-12-02
+updated: 2026-12-29
 ---
 # OHB SE ($OHB)
 
@@ -31,3 +31,13 @@ The Bear Cave's newsletter #355 fleshes out the Grizzly thesis above with the nu
 - **Company response:** OHB called the report an "incomplete and misleading picture."
 
 _Source: The Bear Cave #355, 6 December 2026; original Grizzly report 2 December 2026._
+
+## Update on 2026-12-29
+
+Black Styx has issued an **exit signal** on the Grizzly Research short of OHB SE (campaign published 2 December 2026, 07:37; market cap EUR 4.598bn) at **15:15 on 29 December 2026**, exit price **EUR 221.50**. Total return on the campaign is stated as **−8.0%** — a loss.
+
+The exit notice gives no entry price. The stated return implies an assumed entry of about **EUR 205.09** (221.50 ÷ 1.08 = 205.09), which is essentially the **1 December close** of EUR 205.00; the campaign therefore appears to be measured from the close before publication, not from the 2 December session in which the report landed.
+
+Price path since the report, per the daily closes: EUR 205.00 (1 Dec), 210.00 (2 Dec), 219.00 (3 Dec), 218.00 (4 Dec), 205.50 (7 Dec), 200.50 (8 Dec) — the stock fell early, as the short required — then recovered through 208.50 (16 Dec), 216.50 (23 Dec), 215.00 (28 Dec) and 220.50 (29 Dec). The last print is above the implied entry, which is where the −8.0% comes from. As with the other Black Styx exits, the trigger is the proprietary risk monitor crossing its calibrated thresholds; no change to the thesis is offered, and Grizzly's remaining claims are untouched by the signal.
+
+*Source: Black Styx Capital exit notification, received 29 December 2026 15:27Z. Returns and timings as stated by Black Styx; closes from Yahoo Finance, OHB.DE (XETRA, EUR).*
